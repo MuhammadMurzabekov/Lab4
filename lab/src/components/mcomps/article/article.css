@@ -1,0 +1,8 @@
+.article{
+    grid-area: article;
+    background-color: green;
+    width: 60vw;
+    border-left: black solid 2 px;
+    border-right: black solid 2 px;
+
+}
